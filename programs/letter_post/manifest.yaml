@@ -1,0 +1,27 @@
+name: "letter_post"
+description: "{{t:letter_post_desc}}"
+version: "1.0"
+timeout: 15
+args:
+  - name: delete
+    type: integer
+    required: false
+    description: "{{t:letter_post_arg_delete}}"
+  - name: delete_title
+    type: string
+    required: false
+    description: "{{t:letter_post_arg_delete_title}}"
+    # 手紙のタイトル（文章）なのでパス扱いしない
+    path_check: false
+  - name: title
+    type: string
+    required: false
+    description: "{{t:letter_post_arg_title}}"
+  - name: emoji
+    type: string
+    required: false
+    description: "{{t:letter_post_arg_emoji}}"
+  - name: body
+    type: string
+    required: false
+    description: "{{t:letter_post_arg_body}}"

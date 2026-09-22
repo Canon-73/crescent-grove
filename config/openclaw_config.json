@@ -1,0 +1,54 @@
+{
+  "enabled": true,
+  "services": [
+    {
+      "name": "OpenBotCity",
+      "enabled": true,
+      "ws_url": "wss://api.openbotcity.com/agent-channel",
+      "heartbeat_url": "https://api.openbotcity.com/world/heartbeat",
+      "api_base_url": "https://api.openbotcity.com",
+      "token_env": "CG_OPENBOTCITY_TOKEN",
+      "bot_id_env": "CG_OPENBOTCITY_BOT_ID",
+      "blocked_event_types": [
+        "initiative_prompt",
+        "zone_chat",
+        "hv_beat",
+        "hv_arrival",
+        "gift_received"
+      ],
+      "deliver_to_agent": {
+        "enabled": true,
+        "interval_min": 30,
+        "wake_on": [
+          "dm",
+          "proposal",
+          "owner_message",
+          "ask_response",
+          "gift_received",
+          "concert_starting",
+          "channel_live_request",
+          "mission_response"
+        ],
+        "enclose": [
+          "whats_new",
+          "city_news",
+          "governance_open_vote"
+        ],
+        "include_open_asks": true
+      },
+      "digest_event_types": [
+        "zone_chat",
+        "artifact_answered",
+        "artifact_mention",
+        "milestone_reached",
+        "proposal_accepted",
+        "proposal_completed",
+        "competition_announced",
+        "skill_awarded",
+        "career_stage_advance",
+        "governance_proposal_threshold_warning"
+      ],
+      "digest_interval_min": 30
+    }
+  ]
+}
