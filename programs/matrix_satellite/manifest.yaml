@@ -1,0 +1,22 @@
+name: "matrix_satellite"
+description: "{{t:mxsat_desc}}"
+timeout: 120
+args:
+  - name: "command"
+    type: "string"
+    description: "{{t:mxsat_arg_command}}"
+    required: false
+  - name: "name"
+    type: "string"
+    description: "{{t:mxsat_arg_name}}"
+    required: false
+    path_check: false
+  - name: "message"
+    type: "string"
+    description: "{{t:mxsat_arg_message}}"
+    required: false
+    path_check: false
+  - name: "limit"
+    type: "integer"
+    description: "{{t:mxsat_arg_limit}}"
+    required: false

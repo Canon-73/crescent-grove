@@ -1,0 +1,12 @@
+name: "call_bell"
+description: "{{t:cb_desc}}"
+version: "1.0"
+# SMTP のタイムアウト（15秒）に、未送信分の送り直しを1回ぶん足しても収まる長さ
+timeout: 45
+args:
+  - name: message
+    type: string
+    required: false
+    description: "{{t:cb_arg_message}}"
+    # 届けたい文章そのものなのでパス扱いしない（本文に ../ があっても弾かない）
+    path_check: false
