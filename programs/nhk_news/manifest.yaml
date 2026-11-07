@@ -1,0 +1,23 @@
+name: "nhk_news"
+description: "{{t:nhk_news_desc}}"
+version: "4.0"
+timeout: 30
+# この道具は CG_ の鍵を使わない（CG_WORKSPACE 等の基本情報だけ渡る）
+env: []
+args:
+  - name: count
+    type: integer
+    required: false
+    description: "{{t:nhk_news_arg_count}}"
+  - name: url
+    type: string
+    required: false
+    description: "{{t:nhk_news_arg_url}}"
+  - name: lang
+    type: string
+    required: false
+    description: "{{t:nhk_news_arg_lang}}"
+  - name: genre
+    type: string
+    required: false
+    description: "{{t:nhk_news_arg_genre}}"

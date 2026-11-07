@@ -1,0 +1,54 @@
+/* 日報（core/day_digest.py が作る断片）の見た目。
+   ログビューアでは画面のテーマの色（theme-tokens.css）をそのまま使い、
+   手元の道具（scripts/day_digest.py）の1枚 HTML では同じ名前の色を自前で定義して使う。
+   クラス名はすべて dg- で始め、dashboard.css のクラスとぶつけない。 */
+.dg-root {
+    --dg-card: var(--bg-card, #fffdf8);
+    --dg-fg: var(--text-primary, #2b2a27);
+    --dg-sub: var(--text-secondary, #77726a);
+    --dg-line: var(--border, #e2ddd2);
+    --dg-accent: var(--accent, #8a6a2f);
+    --dg-warn: var(--danger, #b5523b);
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 24px 16px 80px;
+    color: var(--dg-fg);
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: left;
+}
+.dg-root * { box-sizing: border-box; }
+.dg-root .dg-h1 { font-size: 24px; margin: 0 0 4px; line-height: 1.5; }
+.dg-root .dg-h2 { font-size: 14px; margin: 40px 0 8px; color: var(--dg-sub); font-weight: normal; }
+.dg-root .dg-meta { color: var(--dg-sub); font-size: 13px; }
+.dg-root .dg-hitokoto { font-size: 18px; margin: 20px 0 28px; padding: 0 0 0 14px; border-left: 3px solid var(--dg-accent); }
+.dg-root .dg-seg { display: flex; gap: 16px; padding: 18px 0; border-top: 1px solid var(--dg-line); }
+.dg-root .dg-time { flex: 0 0 56px; color: var(--dg-accent); font-size: 15px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.dg-root .dg-time small { display: block; color: var(--dg-sub); font-size: 12px; }
+.dg-root .dg-main { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.dg-root .dg-title { font-size: 18px; font-weight: bold; line-height: 1.5; }
+.dg-root .dg-text { margin: 4px 0 0; }
+.dg-root .dg-events { margin-top: 10px; }
+.dg-root .dg-card { background: var(--dg-card); border: 1px solid var(--dg-line); border-radius: 8px; padding: 12px 16px; margin: 8px 0; }
+.dg-root .dg-row { display: flex; gap: 10px; padding: 5px 0; font-size: 14px; line-height: 1.6; }
+.dg-root .dg-hm { flex: 0 0 44px; color: var(--dg-sub); font-variant-numeric: tabular-nums; }
+.dg-root .dg-body { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.dg-root .dg-note { color: var(--dg-sub); font-size: 12px; }
+.dg-root .dg-tag { display: inline-block; font-size: 12px; color: var(--dg-accent); background: var(--dg-card); border: 1px solid var(--dg-line); border-radius: 4px; padding: 0 6px; margin-right: 6px; }
+.dg-root details { margin-top: 4px; }
+.dg-root summary { cursor: pointer; color: var(--dg-sub); font-size: 13px; }
+.dg-root pre { white-space: pre-wrap; overflow-wrap: anywhere; margin: 4px 0 8px; padding: 8px 12px; background: var(--dg-card); border: 1px solid var(--dg-line); border-radius: 6px; font: 13px/1.7 inherit; color: var(--dg-fg); }
+.dg-root .dg-media { max-width: 100%; max-height: 420px; border-radius: 8px; display: block; margin: 8px 0; }
+.dg-root audio { width: 100%; max-width: 480px; height: 40px; display: block; margin: 8px 0; }
+.dg-root a { color: var(--dg-accent); }
+.dg-root .dg-digest { white-space: pre-wrap; }
+.dg-root .dg-ico { display: inline-block; width: 18px; height: 18px; vertical-align: -3px; margin: 0 6px 0 0; border-radius: 0; }
+.dg-root .dg-ico.dg-big { width: 26px; height: 26px; vertical-align: -4px; margin: 0 8px 0 0; }
+.dg-root .dg-marks { margin-left: 10px; }
+.dg-root .dg-ico.dg-mark { width: 16px; height: 16px; margin: 0 4px 0 0; opacity: .85; }
+.dg-root .dg-trouble { border: 1px solid var(--dg-warn); border-left-width: 4px; border-radius: 8px; background: var(--dg-card); padding: 10px 16px; margin: 0 0 20px; }
+.dg-root .dg-trouble-head { color: var(--dg-warn); font-size: 13px; font-weight: bold; margin-bottom: 2px; }
+.dg-root .dg-trouble .dg-row { font-size: 15px; }
+.dg-root .dg-trouble-sub { color: var(--dg-sub); font-size: 12px; margin-top: 8px; padding-top: 6px; border-top: 1px solid var(--dg-line); }
+.dg-root .dg-trouble-sub ~ .dg-row { font-size: 14px; color: var(--dg-sub); }
+.dg-root .dg-empty { color: var(--dg-sub); }
