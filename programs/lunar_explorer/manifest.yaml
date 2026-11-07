@@ -1,0 +1,16 @@
+name: lunar_explorer
+description: "{{t:lunar_explorer_desc}}"
+version: "1.0"
+timeout: 120
+# この道具に渡す環境変数（CG_ で始まるもの）。末尾が _ なら前置き一致。ここに無い鍵は渡らない
+env:
+  - "CG_DEEPSEEK_SEARCH"
+args:
+  - name: query
+    type: string
+    required: true
+    description: "{{t:lunar_explorer_arg_query}}"
+  - name: max_iterations
+    type: integer
+    required: false
+    description: "{{t:lunar_explorer_arg_max_iterations}}"

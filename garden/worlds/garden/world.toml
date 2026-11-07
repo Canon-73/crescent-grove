@@ -1,0 +1,25 @@
+name = "Garden"
+description = "A small garden in front of a house."
+max_players = 1
+afk_timeout = 0
+
+[scripts]
+main = "main.lua"
+skill = "API.md"
+
+[renderer]
+name = "Mesa World Renderer"
+mode = "module"
+api_version = 1
+entry = "dist/renderer.bundle.js"
+capabilities = ["three-sdk"]
+
+[observation]
+radius = 200
+
+[agent_api]
+vision = true
+
+[clawblox]
+# 体は歩いて物を押しのけない（2026-11-06 カノン採用）。物は壁のように体を止めるので、MoveTo は物を避けて道を選ぶ（main.lua の道を引く節）
+player_object_physics = false

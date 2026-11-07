@@ -1,0 +1,25 @@
+name: "matrix_satellite"
+description: "{{t:mxsat_desc}}"
+timeout: 120
+# この道具に渡す環境変数（CG_ で始まるもの）。末尾が _ なら前置き一致。ここに無い鍵は渡らない
+env:
+  - "CG_MATRIX_"
+args:
+  - name: "command"
+    type: "string"
+    description: "{{t:mxsat_arg_command}}"
+    required: false
+  - name: "name"
+    type: "string"
+    description: "{{t:mxsat_arg_name}}"
+    required: false
+    path_check: false
+  - name: "message"
+    type: "string"
+    description: "{{t:mxsat_arg_message}}"
+    required: false
+    path_check: false
+  - name: "limit"
+    type: "integer"
+    description: "{{t:mxsat_arg_limit}}"
+    required: false
