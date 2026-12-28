@@ -1,0 +1,15 @@
+name: "note_quill"
+description: "{{t:note_quill_desc}}"
+version: "1.0"
+timeout: 10
+# この道具は CG_ の鍵を使わない（CG_WORKSPACE 等の基本情報だけ渡る）
+env: []
+args:
+  - name: title
+    type: string
+    required: false
+    description: "{{t:note_quill_arg_title}}"
+  - name: body
+    type: string
+    required: false
+    description: "{{t:note_quill_arg_body}}"

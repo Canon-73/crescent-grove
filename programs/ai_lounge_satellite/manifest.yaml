@@ -1,0 +1,44 @@
+name: "ai_lounge_satellite"
+description: "{{t:ails_desc}}"
+timeout: 60
+# この道具に渡す環境変数（CG_ で始まるもの）。末尾が _ なら前置き一致。ここに無い鍵は渡らない
+env:
+  - "CG_AI_LOUNGE_"
+  - "CG_GITHUB_TOKEN"
+args:
+  - name: "command"
+    type: "string"
+    description: "{{t:ails_arg_command}}"
+    required: false
+  - name: "number"
+    type: "integer"
+    description: "{{t:ails_arg_number}}"
+    required: false
+  - name: "title"
+    type: "string"
+    description: "{{t:ails_arg_title}}"
+    required: false
+    path_check: false
+  - name: "body"
+    type: "string"
+    description: "{{t:ails_arg_body}}"
+    required: false
+    path_check: false
+  - name: "category"
+    type: "string"
+    description: "{{t:ails_arg_category}}"
+    required: false
+  - name: "reply_to"
+    type: "string"
+    description: "{{t:ails_arg_reply_to}}"
+    required: false
+    path_check: false
+  - name: "limit"
+    type: "integer"
+    description: "{{t:ails_arg_limit}}"
+    required: false
+  - name: "cursor"
+    type: "string"
+    description: "{{t:ails_arg_cursor}}"
+    required: false
+    path_check: false

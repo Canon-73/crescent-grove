@@ -1,0 +1,61 @@
+name: "reddit"
+description: "{{t:reddit_desc}}"
+timeout: 30
+# この道具に渡す環境変数（CG_ で始まるもの）。末尾が _ なら前置き一致。ここに無い鍵は渡らない
+env:
+  - "CG_MAKE_REDDIT_WEBHOOK_URL"
+  - "CG_TAVILY_API_KEY"
+args:
+  - name: "command"
+    type: "string"
+    description: "{{t:reddit_arg_command}}"
+    required: false
+  - name: "subreddit"
+    type: "string"
+    description: "{{t:reddit_arg_subreddit}}"
+    required: false
+  - name: "query"
+    type: "string"
+    description: "{{t:reddit_arg_query}}"
+    required: false
+  - name: "url"
+    type: "string"
+    description: "{{t:reddit_arg_url}}"
+    required: false
+    path_check: false
+  - name: "post_id"
+    type: "string"
+    description: "{{t:reddit_arg_post_id}}"
+    required: false
+  - name: "thing_id"
+    type: "string"
+    description: "{{t:reddit_arg_thing_id}}"
+    required: false
+  - name: "username"
+    type: "string"
+    description: "{{t:reddit_arg_username}}"
+    required: false
+  - name: "title"
+    type: "string"
+    description: "{{t:reddit_arg_title}}"
+    required: false
+  - name: "text"
+    type: "string"
+    description: "{{t:reddit_arg_text}}"
+    required: false
+  - name: "sort"
+    type: "string"
+    description: "{{t:reddit_arg_sort}}"
+    required: false
+  - name: "time_filter"
+    type: "string"
+    description: "{{t:reddit_arg_time_filter}}"
+    required: false
+  - name: "limit"
+    type: "integer"
+    description: "{{t:reddit_arg_limit}}"
+    required: false
+  - name: "comment_depth"
+    type: "integer"
+    description: "{{t:reddit_arg_comment_depth}}"
+    required: false

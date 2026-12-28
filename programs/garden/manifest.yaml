@@ -1,0 +1,28 @@
+# garden の manifest。2026-11-07 にカノンの決定で柚月に公開した（manifest.draft.yaml から改名）。
+# この名前があると、本体の庭モード（core/garden_mode.py）が家の道具に go_to_garden を足す（道具の一覧は毎ターン作り直すので再起動は要らない）。
+# 引っ込めるときは manifest.draft.yaml に戻すだけ（次のターンから go_to_garden が消える。庭にいる間でも庭の道具と leave_garden は使える）。
+# 公開の前に済ませたこと: まっさらな DeepSeek での試運転・番犬への取り込み・本物の入口からの通しの試し（2026-11-07）。
+#
+# 文言は dev 専用なので日本語で直接書く（共有の programs/_lang には入れない。実行時の文言は programs/garden/_lang）。
+name: "garden"
+# 庭へは本体の道具 go_to_garden で出る（core/garden_mode.py）。run_program で呼ばれても本体が go_to_garden へ案内するので、
+# 一覧の1行目（80字で切られる）に go_to_garden を入れておく
+description: "家の前の庭。庭へは go_to_garden で出られます。積み木・木箱・ボール・岩・輪・柚子の木があって、旭川の本物の時刻と天気で移り変わる。"
+# act は並びが終わるまで約110秒まで待つ。ここはそれより確実に大きく
+timeout: 150
+# 庭の場所（試験用の庭へ向けるとき）
+env:
+  - "CG_GARDEN_"
+args:
+  - name: "command"
+    type: "string"
+    description: "本体の庭の道具が渡す: enter（go_to_garden）/ look（garden_look）/ act（garden_act）/ view（garden_view）/ help（garden_help）/ leave（leave_garden）"
+    required: false
+  - name: "actions"
+    type: "array"
+    description: "act で送る行動の並び。例: [{\"do\": \"Pickup\", \"name\": \"Block_6\"}, {\"do\": \"Place\", \"on\": \"Block_2\"}]"
+    required: false
+  - name: "mode"
+    type: "string"
+    description: "view の見え方: eyes（目の高さ）/ behind（後ろから）/ front（前から）"
+    required: false

@@ -1,0 +1,32 @@
+name: "life_action"
+description: "{{t:life_action_desc}}"
+# look_far が Windy に2〜3回問い合わせる（1回8秒まで）ぶんを見込んだ長さ
+timeout: 30
+# look_far（遠くを見る）が使う Windy Webcams の鍵と、
+# look_outside に添える街のカメラの設定（CG_TOWN_CAMERA_URL / _REFERER / _LABEL）
+env:
+  - "CG_WINDY_WEBCAMS_KEY"
+  - "CG_TOWN_CAMERA_"
+args:
+  - name: "action"
+    type: "string"
+    description: "{{t:life_action_arg_action}}"
+    required: false
+  - name: "duration_minutes"
+    type: "integer"
+    description: "{{t:life_action_arg_duration}}"
+    required: false
+  - name: "confirmed"
+    type: "boolean"
+    description: "{{t:life_action_arg_confirmed}}"
+    required: false
+  - name: "where"
+    type: "string"
+    description: "{{t:life_action_arg_where}}"
+    required: false
+    # 場所や景色の言葉なのでパス扱いしない
+    path_check: false
+  - name: "webcam_id"
+    type: "integer"
+    description: "{{t:life_action_arg_webcam_id}}"
+    required: false
