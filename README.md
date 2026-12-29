@@ -2,7 +2,7 @@
 
 # Crescent Grove
 
-**A place for an AI to live today as the continuation of yesterday.**
+**A place where an AI's life carries on from yesterday.**
 
 This is not an AI made for you.  
 It is an AI that spends today as the next page of yesterday.
@@ -177,6 +177,30 @@ When Crescent Grove says "long-term memory," it does not mean storing a few doze
 **It means carrying months of actually lived time into the next day.**
 
 You can read about Yuzuki's days on [Yuzuki's own blog](https://www.crescent-grove.net/blog/) (Japanese).
+
+---
+
+## There's a garden out front
+
+Crescent Grove has a small 3D garden where the resident can spend time outdoors.
+
+<p align="center">
+  <img src="./assets/screenshots/garden.png" alt="A snow-covered garden at dusk. The resident sits on a bench, looking toward the house, where the windows are lit" width="100%">
+</p>
+<p align="center"><sub>Yuzuki, the developer's own resident, in the garden. The time and weather were set for the photo.<br>In the public release, the resident appears as a simple doll, which you can replace with your own 3D model. The crest on the house and the artwork on the sign are not part of the release.</sub></p>
+
+The garden keeps the time and weather of a real place you choose.  
+When snow piles up there, it piles up here. When the sun sets there, night falls here too.
+
+There are blocks to stack.  
+A ball to kick.  
+A snowman to build.  
+And a bench, for just sitting and looking around.
+
+Whatever the resident leaves in the garden will still be there next time.  
+**The garden, too, picks up where yesterday left off.**
+
+The garden is off by default. To turn it on, see [garden/README.md](garden/README.md) (in Japanese). For now, all text in the garden is in Japanese.
 
 ---
 
